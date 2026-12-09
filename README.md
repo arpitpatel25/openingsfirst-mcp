@@ -1,0 +1,45 @@
+# OpeningsFirst MCP: job search from company career pages, for Claude, ChatGPT and any MCP client
+
+OpeningsFirst is a remote MCP server for job search. It reads 140,000+ employers' own career sites (Workday,
+Greenhouse, Lever, SuccessFactors and 70+ other hiring systems) in the United States and India twice a day, so your AI
+sees jobs the day they're posted, often before they reach LinkedIn, Indeed or Naukri. Recruiter and job-board reposts
+are left out; every job links to the employer's page to apply.
+
+- Server URL: `https://openingsfirst.com/mcp` (streamable HTTP, OAuth sign-in)
+- Works in: Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT (developer mode / apps), Codex, Cursor, or your own agent
+- Free to try: 10 questions, then one pass paid once (no subscription). Pricing: https://openingsfirst.com/pricing
+
+## What your AI can do with it
+- Find new jobs for a role and place, from company career pages, with the posting date
+- Show a company's open jobs and its official careers page
+- Role market data: skills asked, years of experience, pay bands where stated, top hiring employers
+- US visa sponsors by job and city, from public Department of Labor filings
+- Remember your search (résumé, target roles, places), tailor your résumé to a job, prepare an application
+- Find who to email about a job (the AI drafts it; you send it)
+- Save a search and check it every day ("what's new for me?")
+
+## Connect
+**Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → `https://openingsfirst.com/mcp`
+**Claude Code:** `claude mcp add --transport http openingsfirst https://openingsfirst.com/mcp`
+**Codex:** add to `~/.codex/config.toml`:
+```toml
+[mcp_servers.openingsfirst]
+url = "https://openingsfirst.com/mcp"
+```
+**Cursor:** `.cursor/mcp.json` → `{"mcpServers": {"openingsfirst": {"url": "https://openingsfirst.com/mcp"}}}`
+**ChatGPT:** Settings → Apps → Developer mode → Create → `https://openingsfirst.com/mcp`
+
+Full steps with screenshots: https://openingsfirst.com/connect
+
+## Try asking
+- "Director of product jobs in New York posted this week"
+- "Which companies are hiring backend engineers in Bengaluru right now?"
+- "Data analyst jobs in Austin at companies that sponsor H-1B visas"
+- "Tailor my résumé for this job and tell me who to email"
+
+## Links
+- Website: https://openingsfirst.com · How it works: https://openingsfirst.com/how-it-works
+- For AI tools: https://openingsfirst.com/llms.txt · https://openingsfirst.com/ai-info
+- Listed in the official MCP Registry
+
+This repository holds documentation only; the server is hosted. Issues and questions are welcome here.
