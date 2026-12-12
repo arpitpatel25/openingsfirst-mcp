@@ -29,7 +29,7 @@ are left out; every job links to the employer's page to apply.
 url = "https://openingsfirst.com/mcp"
 ```
 **Cursor:** `.cursor/mcp.json` → `{"mcpServers": {"openingsfirst": {"url": "https://openingsfirst.com/mcp"}}}`
-**ChatGPT:** Settings → Apps → Developer mode → Create → `https://openingsfirst.com/mcp`
+**ChatGPT:** open https://chatgpt.com/plugins/plugin_asdk_app_6b055425a03c8191a068143cce9364a6 (or search "OpeningsFirst" in the ChatGPT apps directory) → Connect
 
 Full steps with screenshots: https://openingsfirst.com/connect
 
