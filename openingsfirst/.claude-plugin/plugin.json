@@ -1,5 +1,6 @@
 {
   "name": "openingsfirst",
+  "displayName": "OpeningsFirst",
   "version": "2.1.0",
   "description": "Your job search agent in Claude: fresh jobs from 150,000+ company career pages (US and India first), today's best matches, r\u00e9sum\u00e9 tailoring, applying, who to email, follow-ups and interview prep, with a memory of your search.",
   "author": {
@@ -12,6 +13,9 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://openingsfirst.com/privacy",
+  "supportUrl": "https://openingsfirst.com/contact",
+  "documentationUrl": "https://openingsfirst.com/connect",
+  "termsOfServiceUrl": "https://openingsfirst.com/terms",
   "keywords": [
     "jobs",
     "job search",
