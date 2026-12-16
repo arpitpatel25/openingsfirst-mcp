@@ -1,0 +1,18 @@
+{
+  "name": "openingsfirst",
+  "owner": {
+    "name": "OpeningsFirst",
+    "email": "hello@openingsfirst.com"
+  },
+  "metadata": {
+    "description": "OpeningsFirst: your job search agent in Claude."
+  },
+  "plugins": [
+    {
+      "name": "openingsfirst",
+      "source": "./openingsfirst",
+      "description": "Your job search agent in Claude: fresh jobs from 150,000+ company career pages (US and India first), today's best matches, r\u00e9sum\u00e9 tailoring, applying, who to email, follow-ups and interview prep, with a memory of your search.",
+      "version": "2.1.0"
+    }
+  ]
+}

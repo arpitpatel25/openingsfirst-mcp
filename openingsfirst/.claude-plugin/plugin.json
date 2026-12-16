@@ -1,0 +1,21 @@
+{
+  "name": "openingsfirst",
+  "version": "2.1.0",
+  "description": "Your job search agent in Claude: fresh jobs from 150,000+ company career pages (US and India first), today's best matches, r\u00e9sum\u00e9 tailoring, applying, who to email, follow-ups and interview prep, with a memory of your search.",
+  "author": {
+    "name": "OpeningsFirst",
+    "email": "hello@openingsfirst.com",
+    "url": "https://openingsfirst.com"
+  },
+  "homepage": "https://openingsfirst.com/how-it-works",
+  "repository": "https://github.com/arpitpatel25/openingsfirst-mcp",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "job search",
+    "resume",
+    "career",
+    "applications",
+    "interviews"
+  ]
+}

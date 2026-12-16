@@ -20,6 +20,12 @@ are left out; every job links to the employer's page to apply.
 - Find who to email about a job (the AI drafts it; you send it)
 - Save a search and check it every day ("what's new for me?")
 
+## Claude plugin (connector + 20 job-search skills + 9 commands)
+The `openingsfirst/` folder is a Claude plugin: the connector plus skills for finding jobs, tailoring your résumé,
+applying, emailing the right person, follow-ups and interview prep.
+- **Claude Code:** `/plugin install openingsfirst --marketplace arpitpatel25/openingsfirst-mcp`
+- **claude.ai / Claude Desktop:** Customize → Plugins → add marketplace `arpitpatel25/openingsfirst-mcp` → install OpeningsFirst
+
 ## Connect
 **Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → `https://openingsfirst.com/mcp`
 **Claude Code:** `claude mcp add --transport http openingsfirst https://openingsfirst.com/mcp`
