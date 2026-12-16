@@ -1,6 +1,8 @@
 # OpeningsFirst MCP: job search from company career pages, for Claude, ChatGPT and any MCP client
 
 [![Listed on MCP Collection](https://mcpcollection.com/badge/openingsfirst.svg)](https://mcpcollection.com/server/openingsfirst)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arpitpatel25-openingsfirst-mcp-1d0cb947/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arpitpatel25-openingsfirst-mcp-1d0cb947)
+
 
 OpeningsFirst is a remote MCP server for job search. It reads 140,000+ employers' own career sites (Workday,
 Greenhouse, Lever, SuccessFactors and 70+ other hiring systems) in the United States and India twice a day, so your AI
