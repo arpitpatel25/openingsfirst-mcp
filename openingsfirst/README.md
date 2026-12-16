@@ -24,6 +24,16 @@ who you emailed and your interviews, so every chat picks up where the last one e
 
 Free to try with 10 questions; after that, a one-time pass bought on openingsfirst.com (not a subscription).
 
+## Where your data goes
+- **OpeningsFirst** (the connector): what you choose to save for your search (profile and résumé details, targets,
+  saved answers, applications, contacts, emails you logged, interviews), kept until you delete it. Connector call logs
+  are kept 30 days.
+- **Employer career sites**: when you ask Claude to apply and it can use a browser, the skills fill the employer's own
+  application form with your details and résumé.
+- **Your own email**: when you ask Claude to email someone and you have a mail connector (for example Gmail) connected,
+  the outreach and follow-up skills use it to draft or send that email.
+Nothing else is sent anywhere by these skills.
+
 ## Privacy and support
 - What we keep and why: https://openingsfirst.com/privacy . Your data is yours: download or delete it any time.
 - OpeningsFirst never asks for or stores passwords, one-time codes, ID numbers or card details.
