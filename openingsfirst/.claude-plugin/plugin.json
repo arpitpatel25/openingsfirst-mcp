@@ -10,6 +10,8 @@
   "homepage": "https://openingsfirst.com/how-it-works",
   "repository": "https://github.com/arpitpatel25/openingsfirst-mcp",
   "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://openingsfirst.com/privacy",
   "keywords": [
     "jobs",
     "job search",
