@@ -48,6 +48,14 @@ Full steps with screenshots: https://openingsfirst.com/connect
 ## Links
 - Website: https://openingsfirst.com · How it works: https://openingsfirst.com/how-it-works
 - For AI tools: https://openingsfirst.com/llms.txt · https://openingsfirst.com/ai-info
-- Listed in the official MCP Registry
+- Listed in the official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=com.openingsfirst/jobs
+
+## Listed on
+- Glama: https://glama.ai/mcp/connectors/com.openingsfirst/jobs
+- MCP Collection: https://mcpcollection.com/server/openingsfirst
+- mcpservers.org: https://mcpservers.org/servers/openingsfirst-com-connect
+- mcpHQ: https://mcphq.org/servers/openingsfirst/
+- TensorBlock: https://tensorblock.co/mcp/servers/github-arpitpatel25-openingsfirst-mcp-1d0cb947
+- awesome-mcp-list: https://github.com/MobinX/awesome-mcp-list
 
 This repository holds documentation only; the server is hosted. Issues and questions are welcome here.
