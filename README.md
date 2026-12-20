@@ -9,7 +9,7 @@ are left out; every job links to the employer's page to apply.
 
 - Server URL: `https://openingsfirst.com/mcp` (streamable HTTP, OAuth sign-in)
 - Works in: Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT (developer mode / apps), Codex, Cursor, or your own agent
-- Free to try: 10 questions, then one pass paid once (no subscription). Pricing: https://openingsfirst.com/pricing
+- Free to try: 10 questions per account. Then one 3-month membership: ₹599 in India, paid once (nothing renews); $29 every 3 months elsewhere, renewing until you cancel. Fair use: 60 calls a minute, 300 searches and 200 full job views a day, 25 jobs per answer. Pricing: https://openingsfirst.com/pricing
 
 ## What your AI can do with it
 - Find new jobs for a role and place, from company career pages, with the posting date
