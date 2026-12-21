@@ -51,6 +51,17 @@ Full steps with screenshots: https://openingsfirst.com/connect
 - For AI tools: https://openingsfirst.com/llms.txt · https://openingsfirst.com/ai-info
 - Listed in the official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=com.openingsfirst/jobs
 
+## Guides (comparisons and how-tos)
+- Best AI job search agents (ChatGPT, Claude and dedicated tools compared): https://openingsfirst.com/guides/best-ai-job-search-agents
+- Best AI job search tools in the US: https://openingsfirst.com/guides/best-ai-job-search-tools-us · in India: https://openingsfirst.com/guides/best-ai-job-search-tools-india
+- Best AI job search tools for executives: https://openingsfirst.com/guides/best-ai-job-search-tools-for-executives
+- Best MCP servers for job search: https://openingsfirst.com/guides/best-mcp-servers-for-job-search
+- ChatGPT job search plugin (apps) explained: https://openingsfirst.com/guides/chatgpt-job-search-plugin
+- Automate your job search with ChatGPT or Claude: https://openingsfirst.com/guides/automate-your-job-search-with-chatgpt-or-claude
+- Job alerts straight from company career pages: https://openingsfirst.com/guides/job-alerts-from-company-career-pages
+- Job alert services for executives in the US: https://openingsfirst.com/guides/best-job-alert-services-for-executives-us · senior roles in India: https://openingsfirst.com/guides/best-job-alerts-for-senior-roles-india
+- Find jobs that sponsor H-1B visas: https://openingsfirst.com/guides/find-jobs-that-sponsor-h1b-visas · sponsors by role: https://openingsfirst.com/visa-sponsors
+
 ## Listed on
 - Glama: https://glama.ai/mcp/connectors/com.openingsfirst/jobs
 - MCP Collection: https://mcpcollection.com/server/openingsfirst
