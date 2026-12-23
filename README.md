@@ -52,6 +52,13 @@ Full steps with screenshots: https://openingsfirst.com/connect
 - For AI tools: https://openingsfirst.com/llms.txt · https://openingsfirst.com/ai-info
 - Listed in the official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=com.openingsfirst/jobs
 
+## Weekly job lists (free to read)
+Jobs read from employers' own career pages, refreshed weekly in [lists/](lists/README.md):
+- [US new grad and entry-level jobs at employers that file for H-1B visas](lists/us-new-grad-jobs-h1b-employers.md) (F-1 OPT, STEM OPT)
+- [US internships and co-ops at employers that file for H-1B visas](lists/us-internships-h1b-employers.md)
+- [US employers that file for H-1B visas and are hiring this week](lists/us-h1b-employers-hiring-this-week.md)
+- [Fresher and entry-level jobs in India this week](lists/india-fresher-jobs.md)
+
 ## Guides (comparisons and how-tos)
 - Best AI job search agents (ChatGPT, Claude and dedicated tools compared): https://openingsfirst.com/guides/best-ai-job-search-agents
 - Best AI job search tools in the US: https://openingsfirst.com/guides/best-ai-job-search-tools-us · in India: https://openingsfirst.com/guides/best-ai-job-search-tools-india
