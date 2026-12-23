@@ -25,6 +25,7 @@ are left out; every job links to the employer's page to apply.
 The `openingsfirst/` folder is a Claude plugin: the connector plus skills for finding jobs, tailoring your résumé,
 applying, emailing the right person, follow-ups and interview prep.
 - **Claude Code:** `/plugin install openingsfirst --marketplace arpitpatel25/openingsfirst-mcp`
+- **Skills only (Claude Code, Cursor and other agents):** `npx skills add arpitpatel25/openingsfirst-mcp`, then connect the server as below
 - **claude.ai / Claude Desktop:** Customize → Plugins → add marketplace `arpitpatel25/openingsfirst-mcp` → install OpeningsFirst
 
 ## Connect
@@ -68,6 +69,7 @@ Full steps with screenshots: https://openingsfirst.com/connect
 - mcpservers.org: https://mcpservers.org/servers/openingsfirst-com-connect
 - mcpHQ: https://mcphq.org/servers/openingsfirst/
 - TensorBlock: https://tensorblock.co/mcp/servers/github-arpitpatel25-openingsfirst-mcp-1d0cb947
+- skills.sh: https://skills.sh/arpitpatel25/openingsfirst-mcp
 - awesome-mcp-list: https://github.com/MobinX/awesome-mcp-list
 
 This repository holds documentation only; the server is hosted. Issues and questions are welcome here.
