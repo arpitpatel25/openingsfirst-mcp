@@ -22,7 +22,7 @@ who you emailed and your interviews, so every chat picks up where the last one e
 2. Say "set me up" and share your résumé, or ask "what new jobs fit me today?".
 3. Ask Claude to keep going every day ("check for new jobs every morning and get the best ones ready").
 
-Free to try with one full run (your matching jobs, each with a tailored résumé and who to email, in one answer); after that, a 3-month membership bought on openingsfirst.com: $29 every 3 months in the US and elsewhere, renewing until you cancel; ₹599 in India, paid once (nothing renews).
+Free to try with one full application (pick one of your 3 best matching jobs: a tailored résumé, the form prepared for you to check and submit, and the email to someone there); after that, a 3-month membership bought on openingsfirst.com: $29 every 3 months in the US and elsewhere, renewing until you cancel; ₹599 in India, paid once (nothing renews).
 
 ## Where your data goes
 - **OpeningsFirst** (the connector): what you choose to save for your search (profile and résumé details, targets,

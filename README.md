@@ -10,7 +10,7 @@ are left out; every job links to the employer's page to apply.
 
 - Server URL: `https://openingsfirst.com/mcp` (streamable HTTP, OAuth sign-in)
 - Works in: Claude (claude.ai, Claude Desktop, Claude Code), ChatGPT (developer mode / apps), Codex, Cursor, or your own agent
-- Free to try: one full run per account (from your résumé, one answer with your matching jobs, each with a tailored résumé and who to email). Then a 3-month membership: $29 every 3 months in the US and elsewhere, renewing until you cancel; ₹599 in India, paid once (nothing renews). Fair use: 60 calls a minute, 300 searches and 200 full job views a day, 25 jobs per answer. Pricing: https://openingsfirst.com/pricing
+- Free to try: one full application per account (from your résumé it shows your 3 best matching jobs; you pick one, and it tailors your résumé, prepares the company's form for you to check and submit, and writes the email to someone there). Then a 3-month membership: $29 every 3 months in the US and elsewhere, renewing until you cancel; ₹599 in India, paid once (nothing renews). Fair use: 60 calls a minute, 300 searches and 1,000 full job views a day, 25 jobs per answer. Pricing: https://openingsfirst.com/pricing
 
 ## What your AI can do with it
 - Find new jobs for a role and place, from company career pages, with the posting date
@@ -64,6 +64,7 @@ Jobs read from employers' own career pages, refreshed weekly in [lists/](lists/R
 - Best AI job search tools in the US: https://openingsfirst.com/guides/best-ai-job-search-tools-us · in India: https://openingsfirst.com/guides/best-ai-job-search-tools-india
 - Best AI job search tools for executives: https://openingsfirst.com/guides/best-ai-job-search-tools-for-executives
 - Best MCP servers for job search: https://openingsfirst.com/guides/best-mcp-servers-for-job-search
+- Compared with other tools: [Dice](https://openingsfirst.com/guides/dice-alternatives) · [Jobright](https://openingsfirst.com/guides/jobright-alternatives) · [Simplify](https://openingsfirst.com/guides/simplify-alternatives) · [AIApply](https://openingsfirst.com/guides/aiapply-alternatives) · [JobCopilot](https://openingsfirst.com/guides/jobcopilot-alternatives) · [LazyApply](https://openingsfirst.com/guides/lazyapply-alternatives) · [Teal](https://openingsfirst.com/guides/teal-alternatives) · [Tsenta](https://openingsfirst.com/guides/tsenta-alternatives) · [ZipRecruiter](https://openingsfirst.com/guides/ziprecruiter-alternatives) · [Indeed and LinkedIn](https://openingsfirst.com/guides/alternatives-to-indeed-and-linkedin)
 - ChatGPT job search plugin (apps) explained: https://openingsfirst.com/guides/chatgpt-job-search-plugin
 - Automate your job search with ChatGPT or Claude: https://openingsfirst.com/guides/automate-your-job-search-with-chatgpt-or-claude
 - Job alerts straight from company career pages: https://openingsfirst.com/guides/job-alerts-from-company-career-pages
@@ -78,5 +79,6 @@ Jobs read from employers' own career pages, refreshed weekly in [lists/](lists/R
 - TensorBlock: https://tensorblock.co/mcp/servers/github-arpitpatel25-openingsfirst-mcp-1d0cb947
 - skills.sh: https://skills.sh/arpitpatel25/openingsfirst-mcp
 - awesome-mcp-list: https://github.com/MobinX/awesome-mcp-list
+- awesome-mcp-servers: https://github.com/DhanushNehru/awesome-mcp-servers
 
 This repository holds documentation only; the server is hosted. Issues and questions are welcome here.

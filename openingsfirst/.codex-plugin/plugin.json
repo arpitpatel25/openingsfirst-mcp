@@ -16,7 +16,7 @@
   "interface": {
     "displayName": "OpeningsFirst",
     "shortDescription": "Jobs from company career pages",
-    "longDescription": "OpeningsFirst reads the official career pages of 150,000+ employers in the United States and India every day. Search by role, level, place, pay, skills or company, check US visa sponsors, tailor a résumé to a job, find who to email and track applications. It needs an OpeningsFirst account (OAuth sign-in); a new account gets one full run free, then a membership is needed. Applications are sent on the employer's own site.",
+    "longDescription": "OpeningsFirst reads the official career pages of 150,000+ employers in the United States and India every day. Search by role, level, place, pay, skills or company, check US visa sponsors, tailor a résumé to a job, find who to email and track applications. It needs an OpeningsFirst account (OAuth sign-in); a new account gets one full application free, then a membership is needed. Applications are sent on the employer's own site.",
     "developerName": "OpeningsFirst",
     "category": "Productivity",
     "capabilities": ["Interactive", "Read", "Write"],
