@@ -30,7 +30,7 @@ Claude Code can run your job search from the terminal once it has a live source 
 4. `/openingsfirst:daily-hunt` for the new jobs that fit you, `/openingsfirst:tailor` for a résumé made for one of them,
    `/openingsfirst:email` for who to write to. You check and submit each application yourself.
 
-To have it every morning, use `/openingsfirst:routine`, or a scheduled task in Claude: https://openingsfirst.com/guides/claude-job-search-connectors
+To have it every morning, use `/openingsfirst:routine`, or a scheduled task in Claude: https://openingsfirst.com/guides/how-to-get-job-alerts-in-claude
 
 ## Claude plugin (connector + 20 job-search skills + 9 commands)
 The `openingsfirst/` folder is a Claude plugin: the connector plus skills for finding jobs, tailoring your résumé,
