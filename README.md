@@ -21,6 +21,17 @@ are left out; every job links to the employer's page to apply.
 - Find who to email about a job (the AI drafts it; you send it)
 - Save a search and check it every day ("what's new for me?")
 
+## Find jobs with Claude Code
+Claude Code can run your job search from the terminal once it has a live source of jobs. No scraper to build:
+1. Install the plugin: `/plugin install openingsfirst --marketplace arpitpatel25/openingsfirst-mcp`
+   (or only the server: `claude mcp add --transport http openingsfirst https://openingsfirst.com/mcp`)
+2. Type `/mcp`, pick openingsfirst, choose Authenticate and sign in.
+3. `/openingsfirst:setup` with your résumé, roles and places.
+4. `/openingsfirst:daily-hunt` for the new jobs that fit you, `/openingsfirst:tailor` for a résumé made for one of them,
+   `/openingsfirst:email` for who to write to. You check and submit each application yourself.
+
+To have it every morning, use `/openingsfirst:routine`, or a scheduled task in Claude: https://openingsfirst.com/guides/claude-job-search-connectors
+
 ## Claude plugin (connector + 20 job-search skills + 9 commands)
 The `openingsfirst/` folder is a Claude plugin: the connector plus skills for finding jobs, tailoring your résumé,
 applying, emailing the right person, follow-ups and interview prep.
@@ -76,6 +87,8 @@ Jobs read from employers' own career pages, refreshed weekly in [lists/](lists/R
 - ChatGPT job search plugin (apps) explained: https://openingsfirst.com/guides/chatgpt-job-search-plugin
 - Automate your job search with ChatGPT or Claude: https://openingsfirst.com/guides/automate-your-job-search-with-chatgpt-or-claude
 - Job search connector for Claude, step by step: https://openingsfirst.com/guides/claude-job-search-connectors
+- Job alerts inside ChatGPT: https://openingsfirst.com/guides/how-to-get-job-alerts-in-chatgpt
+- Tools that monitor company career pages: https://openingsfirst.com/guides/best-tools-to-monitor-company-career-pages
 - AI agents that find new jobs every day: https://openingsfirst.com/guides/ai-agent-that-finds-new-jobs-every-day
 - Using a ChatGPT Dot for a job search: https://openingsfirst.com/guides/chatgpt-dot-for-job-search
 - Job alerts straight from company career pages: https://openingsfirst.com/guides/job-alerts-from-company-career-pages
