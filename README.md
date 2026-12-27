@@ -28,8 +28,11 @@ applying, emailing the right person, follow-ups and interview prep.
 - **Skills only (Claude Code, Cursor and other agents):** `npx skills add arpitpatel25/openingsfirst-mcp`, then connect the server as below
 - **claude.ai / Claude Desktop:** Customize → Plugins → add marketplace `arpitpatel25/openingsfirst-mcp` → install OpeningsFirst
 
-## Connect
-**Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → `https://openingsfirst.com/mcp`
+## How to connect a job board to Claude, ChatGPT or Claude Code
+Pasting a job board's web address into a chat doesn't connect it; the AI needs an MCP server. This is one for jobs from
+employers' own career pages: no API key and no coding, you sign in once.
+
+**Claude (claude.ai / Desktop):** Customize → Connectors → Add → Add custom connector → `https://openingsfirst.com/mcp`
 **Claude Code:** `claude mcp add --transport http openingsfirst https://openingsfirst.com/mcp`
 **Codex:** add to `~/.codex/config.toml`:
 ```toml
@@ -40,6 +43,11 @@ url = "https://openingsfirst.com/mcp"
 **ChatGPT:** open https://chatgpt.com/plugins/plugin_asdk_app_6b055425a03c8191a068143cce9364a6 (or search "OpeningsFirst" in the ChatGPT apps directory) → Connect
 
 Full steps with screenshots: https://openingsfirst.com/connect
+
+## Get told when a company posts a new job
+Say "watch Stripe" (any company). New jobs on that company's own careers site are kept for you, with one short daily
+message on the days something is waiting. For a role instead of a company, set up email alerts by role, level and city:
+new matches arrive at 8 am and 6 pm. Career pages are read every day, big employers every 3 hours.
 
 ## Try asking
 - "Director of product jobs in New York posted this week"
@@ -67,6 +75,9 @@ Jobs read from employers' own career pages, refreshed weekly in [lists/](lists/R
 - Compared with other tools: [Dice](https://openingsfirst.com/guides/dice-alternatives) · [Jobright](https://openingsfirst.com/guides/jobright-alternatives) · [Simplify](https://openingsfirst.com/guides/simplify-alternatives) · [AIApply](https://openingsfirst.com/guides/aiapply-alternatives) · [JobCopilot](https://openingsfirst.com/guides/jobcopilot-alternatives) · [LazyApply](https://openingsfirst.com/guides/lazyapply-alternatives) · [Teal](https://openingsfirst.com/guides/teal-alternatives) · [Tsenta](https://openingsfirst.com/guides/tsenta-alternatives) · [ZipRecruiter](https://openingsfirst.com/guides/ziprecruiter-alternatives) · [Indeed and LinkedIn](https://openingsfirst.com/guides/alternatives-to-indeed-and-linkedin)
 - ChatGPT job search plugin (apps) explained: https://openingsfirst.com/guides/chatgpt-job-search-plugin
 - Automate your job search with ChatGPT or Claude: https://openingsfirst.com/guides/automate-your-job-search-with-chatgpt-or-claude
+- Job search connector for Claude, step by step: https://openingsfirst.com/guides/claude-job-search-connectors
+- AI agents that find new jobs every day: https://openingsfirst.com/guides/ai-agent-that-finds-new-jobs-every-day
+- Using a ChatGPT Dot for a job search: https://openingsfirst.com/guides/chatgpt-dot-for-job-search
 - Job alerts straight from company career pages: https://openingsfirst.com/guides/job-alerts-from-company-career-pages
 - Job alert services for executives in the US: https://openingsfirst.com/guides/best-job-alert-services-for-executives-us · senior roles in India: https://openingsfirst.com/guides/best-job-alerts-for-senior-roles-india
 - Find jobs that sponsor H-1B visas: https://openingsfirst.com/guides/find-jobs-that-sponsor-h1b-visas · sponsors by role: https://openingsfirst.com/visa-sponsors
