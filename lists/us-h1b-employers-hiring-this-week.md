@@ -1,138 +1,138 @@
 # US employers that file for H-1B visas and are hiring this week
 
-**Updated 23 December 2026.** 2,984 new jobs at 472 employers, in the kinds of jobs they have filed H-1B applications for.
+**Updated 28 December 2026.** 1,871 new jobs at 362 employers, in the kinds of jobs they have filed H-1B applications for.
 
 ## By job
 
 | Job | New jobs this week | Companies | All sponsors for this job |
 |---|---:|---:|---|
-| Software Engineer | 791 | 205 | [Software Engineer sponsors](https://openingsfirst.com/visa-sponsors/software-engineer) |
-| Project and Program Manager | 701 | 174 | [Project and Program Manager sponsors](https://openingsfirst.com/visa-sponsors/project-manager) |
-| Product Manager | 256 | 107 | [Product Manager sponsors](https://openingsfirst.com/visa-sponsors/product-manager) |
-| Machine Learning Engineer | 144 | 48 | [Machine Learning Engineer sponsors](https://openingsfirst.com/visa-sponsors/machine-learning-engineer) |
-| Electrical Engineer | 139 | 40 | [Electrical Engineer sponsors](https://openingsfirst.com/visa-sponsors/electrical-engineer) |
-| Engineering Manager | 136 | 56 | [Engineering Manager sponsors](https://openingsfirst.com/visa-sponsors/engineering-manager) |
-| Solutions Architect | 100 | 39 | [Solutions Architect sponsors](https://openingsfirst.com/visa-sponsors/solutions-architect) |
-| Mechanical Engineer | 88 | 38 | [Mechanical Engineer sponsors](https://openingsfirst.com/visa-sponsors/mechanical-engineer) |
-| Security Engineer | 82 | 41 | [Security Engineer sponsors](https://openingsfirst.com/visa-sponsors/security-engineer) |
-| Data Scientist | 79 | 44 | [Data Scientist sponsors](https://openingsfirst.com/visa-sponsors/data-scientist) |
-| Data Analyst | 77 | 50 | [Data Analyst sponsors](https://openingsfirst.com/visa-sponsors/data-analyst) |
-| QA and Test Engineer | 73 | 42 | [QA and Test Engineer sponsors](https://openingsfirst.com/visa-sponsors/qa-engineer) |
-| Business Analyst | 71 | 44 | [Business Analyst sponsors](https://openingsfirst.com/visa-sponsors/business-analyst) |
-| DevOps and Cloud Engineer | 67 | 43 | [DevOps and Cloud Engineer sponsors](https://openingsfirst.com/visa-sponsors/devops-engineer) |
-| Financial Analyst | 66 | 30 | [Financial Analyst sponsors](https://openingsfirst.com/visa-sponsors/financial-analyst) |
-| Data Engineer | 56 | 28 | [Data Engineer sponsors](https://openingsfirst.com/visa-sponsors/data-engineer) |
-| UX and Product Designer | 38 | 21 | [UX and Product Designer sponsors](https://openingsfirst.com/visa-sponsors/ux-designer) |
-| Accountant | 20 | 7 | [Accountant sponsors](https://openingsfirst.com/visa-sponsors/accountant) |
+| Software Engineer | 431 | 117 | [Software Engineer sponsors](https://openingsfirst.com/visa-sponsors/software-engineer) |
+| Project and Program Manager | 396 | 118 | [Project and Program Manager sponsors](https://openingsfirst.com/visa-sponsors/project-manager) |
+| Product Manager | 144 | 77 | [Product Manager sponsors](https://openingsfirst.com/visa-sponsors/product-manager) |
+| Security Engineer | 132 | 38 | [Security Engineer sponsors](https://openingsfirst.com/visa-sponsors/security-engineer) |
+| Electrical Engineer | 119 | 38 | [Electrical Engineer sponsors](https://openingsfirst.com/visa-sponsors/electrical-engineer) |
+| Machine Learning Engineer | 92 | 48 | [Machine Learning Engineer sponsors](https://openingsfirst.com/visa-sponsors/machine-learning-engineer) |
+| Solutions Architect | 81 | 29 | [Solutions Architect sponsors](https://openingsfirst.com/visa-sponsors/solutions-architect) |
+| Engineering Manager | 77 | 41 | [Engineering Manager sponsors](https://openingsfirst.com/visa-sponsors/engineering-manager) |
+| Data Analyst | 64 | 35 | [Data Analyst sponsors](https://openingsfirst.com/visa-sponsors/data-analyst) |
+| Data Scientist | 50 | 27 | [Data Scientist sponsors](https://openingsfirst.com/visa-sponsors/data-scientist) |
+| Business Analyst | 50 | 30 | [Business Analyst sponsors](https://openingsfirst.com/visa-sponsors/business-analyst) |
+| QA and Test Engineer | 46 | 23 | [QA and Test Engineer sponsors](https://openingsfirst.com/visa-sponsors/qa-engineer) |
+| DevOps and Cloud Engineer | 42 | 28 | [DevOps and Cloud Engineer sponsors](https://openingsfirst.com/visa-sponsors/devops-engineer) |
+| Financial Analyst | 41 | 20 | [Financial Analyst sponsors](https://openingsfirst.com/visa-sponsors/financial-analyst) |
+| Mechanical Engineer | 36 | 19 | [Mechanical Engineer sponsors](https://openingsfirst.com/visa-sponsors/mechanical-engineer) |
+| Data Engineer | 36 | 22 | [Data Engineer sponsors](https://openingsfirst.com/visa-sponsors/data-engineer) |
+| UX and Product Designer | 27 | 13 | [UX and Product Designer sponsors](https://openingsfirst.com/visa-sponsors/ux-designer) |
+| Accountant | 7 | 3 | [Accountant sponsors](https://openingsfirst.com/visa-sponsors/accountant) |
 
 ## The 100 employers with the most new jobs
 
 | Company | New jobs this week | Mostly | H-1B filings for these jobs |
 |---|---:|---|---:|
-| Amazon | 381 | Software Engineer, Project and Program Manager, Machine Learning Engineer | 18,066 |
-| Apple | 140 | Software Engineer, Electrical Engineer, Machine Learning Engineer | 2,621 |
-| Capital One | 114 | Software Engineer, Product Manager, Project and Program Manager | 716 |
-| AECOM | 90 | Project and Program Manager, Electrical Engineer, Engineering Manager | 34 |
-| Oracle | 82 | Software Engineer, Project and Program Manager, DevOps and Cloud Engineer | 625 |
-| JPMorgan Chase | 77 | Software Engineer, Project and Program Manager, Product Manager | 1,598 |
-| Turner & Townsend | 67 | Project and Program Manager, Business Analyst | 15 |
-| Nvidia | 49 | Software Engineer, Machine Learning Engineer, Project and Program Manager | 1,625 |
-| Citi | 39 | Software Engineer, Financial Analyst, Business Analyst | 434 |
-| WSP Global | 36 | Mechanical Engineer, Engineering Manager, Project and Program Manager | 40 |
-| Snap Inc. | 36 | Software Engineer, Machine Learning Engineer, Product Manager | 255 |
-| Capgemini | 33 | Software Engineer, Solutions Architect, Data Engineer | 649 |
-| Ford Motor Company | 33 | Software Engineer, Engineering Manager, Electrical Engineer | 404 |
-| Applied Materials | 33 | Project and Program Manager, Software Engineer, Mechanical Engineer | 116 |
-| Bristol-Myers Squibb | 32 | Project and Program Manager, Engineering Manager, Software Engineer | 42 |
-| Wipro | 32 | Solutions Architect, Software Engineer, Project and Program Manager | 491 |
-| Microsoft | 30 | Software Engineer, Product Manager, DevOps and Cloud Engineer | 361 |
-| Boeing | 29 | Software Engineer, Project and Program Manager, Engineering Manager | 15 |
-| Cisco | 29 | Software Engineer, Project and Program Manager, Solutions Architect | 604 |
-| Robinhood | 27 | Software Engineer, UX and Product Designer, DevOps and Cloud Engineer | 159 |
-| Micron Technology | 26 | Electrical Engineer, Software Engineer, Machine Learning Engineer | 77 |
-| LTIMindtree | 26 | Software Engineer, Project and Program Manager, QA and Test Engineer | 450 |
-| Abbott Laboratories | 25 | Project and Program Manager, Financial Analyst, Data Analyst | 22 |
-| AbbVie | 25 | Project and Program Manager, Data Analyst, Engineering Manager | 18 |
-| Palo Alto Networks | 23 | Solutions Architect, Machine Learning Engineer, Software Engineer | 366 |
-| Salesforce | 21 | Software Engineer, Solutions Architect, Project and Program Manager | 277 |
-| American Express | 21 | Software Engineer, Product Manager, Project and Program Manager | 326 |
-| Eaton Corporation | 20 | Electrical Engineer, Mechanical Engineer, Engineering Manager | 39 |
-| Fiserv | 20 | Software Engineer, Project and Program Manager, Product Manager | 90 |
-| Starbucks | 19 | Project and Program Manager, Software Engineer, Financial Analyst | 38 |
-| Teradyne | 18 | Software Engineer, Electrical Engineer, Engineering Manager | 24 |
-| CNH Industrial | 18 | QA and Test Engineer, Product Manager, Engineering Manager | 22 |
-| Deloitte | 17 | Software Engineer, Solutions Architect, Data Engineer | 731 |
-| PayPal | 17 | Software Engineer, Product Manager, Data Scientist | 880 |
-| EY | 15 | Security Engineer, Software Engineer, Data Scientist | 102 |
-| Uber | 14 | Software Engineer, Product Manager, Project and Program Manager | 438 |
-| FedEx | 14 | Data Engineer, Business Analyst, Data Scientist | 175 |
-| Arcadis | 14 | Project and Program Manager, Electrical Engineer, Mechanical Engineer | 23 |
-| CVS Health | 14 | Software Engineer, Product Manager, Data Engineer | 642 |
-| Westwood Professional Services | 12 | Electrical Engineer, Engineering Manager | 4 |
-| L3Harris Technologies | 12 | Project and Program Manager | 1 |
-| Netflix | 12 | Security Engineer, Software Engineer, Project and Program Manager | 251 |
-| HDR, Inc. | 12 | Mechanical Engineer, Engineering Manager, Project and Program Manager | 19 |
-| Stantec | 12 | Project and Program Manager, Mechanical Engineer, Electrical Engineer | 19 |
-| IBM | 11 | Software Engineer, UX and Product Designer, Product Manager | 260 |
+| Leidos | 202 | Software Engineer, Security Engineer, Solutions Architect | 16 |
+| Amazon | 184 | Software Engineer, Project and Program Manager, Machine Learning Engineer | 17,776 |
+| JPMorgan Chase | 60 | Software Engineer, Product Manager, Project and Program Manager | 1,770 |
+| Apple | 58 | Electrical Engineer, Project and Program Manager, Machine Learning Engineer | 2,560 |
+| Capital One | 55 | Software Engineer, Data Analyst, Project and Program Manager | 886 |
+| Starbucks | 47 | Project and Program Manager, Software Engineer, Security Engineer | 50 |
+| AECOM | 46 | Project and Program Manager, Electrical Engineer, Engineering Manager | 33 |
+| Turner & Townsend | 43 | Project and Program Manager, Data Analyst | 16 |
+| Citi | 33 | Software Engineer, Project and Program Manager, Financial Analyst | 434 |
+| Oracle | 27 | Project and Program Manager, Security Engineer, Software Engineer | 615 |
+| WSP Global | 23 | Mechanical Engineer, Engineering Manager, Project and Program Manager | 37 |
+| Wipro | 22 | Software Engineer, Solutions Architect, QA and Test Engineer | 483 |
+| Nvidia | 22 | Electrical Engineer, DevOps and Cloud Engineer, Project and Program Manager | 1,578 |
+| Applied Materials | 21 | Project and Program Manager, Electrical Engineer, Product Manager | 95 |
+| Capgemini | 20 | Software Engineer, Solutions Architect, Data Engineer | 644 |
+| LTM (LTIMindtree) | 20 | Software Engineer, Project and Program Manager, Data Engineer | 631 |
+| CVS Health | 20 | Software Engineer, Product Manager, Engineering Manager | 618 |
+| AbbVie | 18 | Data Scientist, Data Analyst, Project and Program Manager | 17 |
+| CNH Industrial | 16 | QA and Test Engineer, Engineering Manager, Electrical Engineer | 19 |
+| American Express | 16 | Software Engineer, Machine Learning Engineer, Product Manager | 286 |
+| Thermo Fisher | 15 | Product Manager, Financial Analyst, Project and Program Manager | 16 |
+| Humana | 15 | Security Engineer, Solutions Architect, Data Analyst | 126 |
+| FedEx | 13 | Data Scientist, Product Manager, Financial Analyst | 111 |
+| IBM | 13 | Project and Program Manager, UX and Product Designer, Software Engineer | 295 |
+| Cisco | 13 | Project and Program Manager, Software Engineer, Security Engineer | 578 |
+| Ford Motor Company | 12 | Electrical Engineer, QA and Test Engineer, Mechanical Engineer | 69 |
+| Eaton Corporation | 11 | Electrical Engineer, Mechanical Engineer, Product Manager | 22 |
 | Infosys | 11 | Project and Program Manager | 7 |
-| HPE | 11 | Project and Program Manager, Software Engineer, Product Manager | 265 |
-| Truist Financial | 11 | Software Engineer, Project and Program Manager, Security Engineer | 135 |
-| State Street Corporation | 11 | Machine Learning Engineer, Software Engineer, DevOps and Cloud Engineer | 54 |
-| ASML Holding | 10 | Mechanical Engineer, Electrical Engineer, Product Manager | 124 |
-| Trimble | 10 | Project and Program Manager, Product Manager, Software Engineer | 30 |
-| Honeywell Aerospace | 10 | Software Engineer, Project and Program Manager | 4 |
-| Terracon Consultants, Inc. | 10 | Project and Program Manager | 7 |
-| Novogradac & Company LLP | 10 | Accountant | 1 |
-| Siemens | 10 | Project and Program Manager, Mechanical Engineer, Engineering Manager | 51 |
-| Qualcomm | 10 | Software Engineer, Project and Program Manager, Mechanical Engineer | 389 |
-| The Home Depot | 10 | Software Engineer, Business Analyst, UX and Product Designer | 235 |
-| Thermo Fisher | 10 | Project and Program Manager, Security Engineer, Data Scientist | 24 |
-| Tech Mahindra | 10 | Software Engineer, Business Analyst, Solutions Architect | 350 |
-| PACCAR | 9 | Data Analyst, Project and Program Manager, QA and Test Engineer | 16 |
-| FIS (Fidelity National Information Services) | 9 | Product Manager, Software Engineer, Project and Program Manager | 232 |
-| Vertiv | 9 | Electrical Engineer, Mechanical Engineer | 6 |
-| Roblox | 9 | Software Engineer, Product Manager | 117 |
-| Boston Scientific | 9 | Engineering Manager, Project and Program Manager, Business Analyst | 31 |
-| McKesson Corporation | 9 | Business Analyst, DevOps and Cloud Engineer, Software Engineer | 45 |
-| Bosch | 9 | Software Engineer, Project and Program Manager, Electrical Engineer | 62 |
-| Mayo Clinic | 9 | Security Engineer, Software Engineer, Data Scientist | 8 |
-| ALTEN Technology USA | 8 | Project and Program Manager, Mechanical Engineer, Electrical Engineer | 51 |
-| CoreWeave | 8 | Project and Program Manager, Security Engineer, Product Manager | 16 |
-| Snowflake | 8 | Data Engineer, Software Engineer, Product Manager | 364 |
-| Johns Hopkins University | 8 | Project and Program Manager, Data Analyst, Business Analyst | 42 |
-| HP | 8 | Product Manager, Mechanical Engineer, Project and Program Manager | 52 |
-| Google | 8 | Software Engineer, Project and Program Manager, Machine Learning Engineer | 6,631 |
-| Humana | 8 | Solutions Architect, Product Manager, Machine Learning Engineer | 105 |
-| Eli Lilly and Company | 8 | Project and Program Manager, Product Manager, Data Engineer | 11 |
-| Synopsys | 8 | Software Engineer, Solutions Architect, Machine Learning Engineer | 18 |
-| UST | 8 | Software Engineer, DevOps and Cloud Engineer, Project and Program Manager | 218 |
-| General Motors | 8 | Mechanical Engineer, Electrical Engineer, Machine Learning Engineer | 365 |
-| HNTB Corporation | 8 | Project and Program Manager | 2 |
-| ICF | 7 | Software Engineer, DevOps and Cloud Engineer, Data Engineer | 28 |
-| Pacific Gas and Electric Company | 7 | Project and Program Manager | 2 |
-| Genentech | 7 | Software Engineer, Project and Program Manager, Data Scientist | 39 |
-| Equinix | 7 | Software Engineer, Project and Program Manager, Solutions Architect | 50 |
-| Nike | 7 | Software Engineer, Data Scientist, Project and Program Manager | 147 |
-| Airbnb | 7 | Project and Program Manager, Software Engineer, Data Scientist | 120 |
-| Dell Technologies | 7 | Project and Program Manager, Mechanical Engineer, Machine Learning Engineer | 65 |
-| Twilio | 7 | Machine Learning Engineer, UX and Product Designer, Project and Program Manager | 18 |
-| ABB | 7 | Project and Program Manager, Mechanical Engineer, Electrical Engineer | 9 |
-| Cleveland Clinic | 7 | Project and Program Manager | 2 |
-| Fidelity Investments | 7 | Software Engineer, Data Analyst, Project and Program Manager | 881 |
-| Improvado | 7 | Data Analyst | 1 |
-| Huntington Bancshares | 6 | Business Analyst, Data Analyst, Data Scientist | 10 |
-| Toast, Inc. | 6 | Software Engineer, Product Manager, Solutions Architect | 18 |
-| Amgen | 6 | Project and Program Manager, Engineering Manager, Data Scientist | 21 |
-| Coinbase | 6 | Engineering Manager, Software Engineer, Project and Program Manager | 98 |
-| Stripe | 6 | Project and Program Manager, UX and Product Designer, Software Engineer | 178 |
-| Emerson Electric | 6 | Project and Program Manager, Software Engineer | 2 |
-| Nextdoor, Inc. | 6 | Software Engineer | 7 |
-| SAP | 6 | Product Manager, Machine Learning Engineer, UX and Product Designer | 29 |
-| Renesas Electronics | 6 | Electrical Engineer, QA and Test Engineer, Engineering Manager | 11 |
+| HDR, Inc. | 11 | Project and Program Manager, Electrical Engineer, Mechanical Engineer | 19 |
+| Teradyne | 11 | Electrical Engineer, Project and Program Manager | 3 |
+| Arcadis | 11 | Project and Program Manager, Electrical Engineer, Mechanical Engineer | 22 |
+| Columbia University | 11 | Project and Program Manager | 1 |
+| Uber | 10 | Product Manager, Software Engineer, Project and Program Manager | 454 |
+| Fiserv | 10 | Software Engineer, QA and Test Engineer, Product Manager | 86 |
+| Micron Technology | 10 | Electrical Engineer, DevOps and Cloud Engineer, Engineering Manager | 27 |
+| Boeing | 10 | Engineering Manager, Mechanical Engineer, Product Manager | 12 |
+| Zoox | 9 | Electrical Engineer, Engineering Manager, Project and Program Manager | 219 |
+| HPE | 9 | Project and Program Manager, Software Engineer, Electrical Engineer | 230 |
+| Genentech | 8 | Machine Learning Engineer, Data Analyst, Software Engineer | 21 |
+| BNY | 8 | UX and Product Designer, Product Manager | 8 |
+| The Home Depot | 8 | Data Analyst, UX and Product Designer, Machine Learning Engineer | 192 |
+| Truist Financial | 8 | Software Engineer, Security Engineer, Project and Program Manager | 135 |
+| Gainwell Technologies | 8 | Business Analyst | 2 |
+| ALTEN Technology USA | 8 | Electrical Engineer, Mechanical Engineer, Project and Program Manager | 51 |
+| Bosch | 8 | Machine Learning Engineer, Project and Program Manager, Software Engineer | 62 |
+| Elevance Health | 7 | Business Analyst, Product Manager, Project and Program Manager | 17 |
+| PayPal | 7 | Data Scientist, Product Manager, Software Engineer | 872 |
+| State Street Corporation | 7 | Software Engineer, Machine Learning Engineer, QA and Test Engineer | 51 |
+| Robinhood | 7 | Data Engineer, Engineering Manager, Data Scientist | 39 |
+| EY | 7 | Security Engineer | 75 |
+| Cache Valley Electric | 6 | Project and Program Manager | 1 |
+| Mayo Clinic | 6 | Security Engineer, Software Engineer, Machine Learning Engineer | 8 |
+| Stantec | 6 | Electrical Engineer, Project and Program Manager, Mechanical Engineer | 19 |
+| SAP | 6 | Product Manager, UX and Product Designer, Data Scientist | 22 |
+| Tech Mahindra | 6 | Solutions Architect, Software Engineer, QA and Test Engineer | 314 |
+| Microsoft | 6 | Software Engineer, DevOps and Cloud Engineer, Product Manager | 348 |
+| Comcast Corporation | 6 | Software Engineer, Data Scientist, Machine Learning Engineer | 267 |
+| Abbott Laboratories | 6 | Project and Program Manager | 4 |
+| Heartland Business Systems, LLC | 6 | Security Engineer | 2 |
+| Bristol-Myers Squibb | 5 | Project and Program Manager, Engineering Manager, Product Manager | 19 |
+| Johns Hopkins University | 5 | Project and Program Manager, Business Analyst, Software Engineer | 42 |
+| Corning Inc. | 5 | Project and Program Manager, Machine Learning Engineer, Security Engineer | 3 |
+| Terracon Consultants, Inc. | 5 | Project and Program Manager | 7 |
+| Qualcomm | 5 | Project and Program Manager, Data Scientist, Engineering Manager | 41 |
+| Waymo | 5 | Software Engineer, Machine Learning Engineer | 258 |
+| L3Harris Technologies | 5 | Project and Program Manager | 1 |
+| Becton, Dickinson and Company (BD) | 5 | Project and Program Manager, Electrical Engineer, Solutions Architect | 12 |
+| Synopsys | 5 | Software Engineer, Solutions Architect, Machine Learning Engineer | 18 |
+| Genpact | 5 | Project and Program Manager, Solutions Architect | 6 |
+| Databricks | 5 | Machine Learning Engineer, Solutions Architect, Software Engineer | 434 |
+| Novogradac & Company LLP | 5 | Accountant | 1 |
+| DigitalOcean | 5 | Software Engineer, Machine Learning Engineer | 14 |
+| eSimplicity, Inc. | 5 | Data Engineer, DevOps and Cloud Engineer, Business Analyst | 4 |
+| Bose Corporation | 5 | Project and Program Manager, Machine Learning Engineer | 4 |
+| Accenture | 4 | Business Analyst, Project and Program Manager, Product Manager | 41 |
+| Eversource Energy Service Company | 4 | Data Analyst, Engineering Manager, Solutions Architect | 3 |
+| FIS (Fidelity National Information Services) | 4 | Project and Program Manager, Product Manager, Security Engineer | 15 |
+| DoorDash USA | 4 | UX and Product Designer, DevOps and Cloud Engineer, Machine Learning Engineer | 38 |
+| Pacific Gas and Electric Company | 4 | Project and Program Manager, Solutions Architect, Data Analyst | 4 |
+| Trimble | 4 | DevOps and Cloud Engineer, Project and Program Manager, Software Engineer | 27 |
+| Nagarro | 4 | Software Engineer, Project and Program Manager, Business Analyst | 20 |
+| Best Buy | 4 | Security Engineer, Project and Program Manager, Data Scientist | 12 |
+| Hitachi Energy | 4 | Electrical Engineer, Project and Program Manager | 4 |
+| Salesforce | 4 | Software Engineer, Machine Learning Engineer | 111 |
+| Equinix | 4 | Security Engineer, Software Engineer, Project and Program Manager | 54 |
+| Airbnb | 4 | Software Engineer, Data Scientist | 118 |
+| Palo Alto Networks | 4 | Software Engineer, DevOps and Cloud Engineer, QA and Test Engineer | 292 |
+| Nokia | 4 | Machine Learning Engineer, Mechanical Engineer, Solutions Architect | 72 |
+| Pinterest | 4 | Project and Program Manager, Machine Learning Engineer, Software Engineer | 276 |
+| Nextdoor, Inc. | 4 | Software Engineer | 7 |
+| Tubi | 4 | Software Engineer, Engineering Manager, UX and Product Designer | 18 |
+| Komodo Health | 4 | Product Manager | 2 |
+| Honeywell Aerospace | 4 | Project and Program Manager, Software Engineer | 4 |
+| AFL Telecommunications LLC | 4 | Business Analyst, Project and Program Manager | 2 |
+| Select Minds LLC | 4 | Project and Program Manager | 1 |
+| LPA, Inc. | 4 | Project and Program Manager | 1 |
+| Huntington Bancshares | 3 | Data Scientist, Solutions Architect, DevOps and Cloud Engineer | 7 |
+| Siemens | 3 | Mechanical Engineer, Project and Program Manager, Machine Learning Engineer | 27 |
+| Stripe | 3 | Project and Program Manager, Product Manager, Software Engineer | 195 |
+| Renesas Electronics | 3 | Electrical Engineer, Engineering Manager | 9 |
 
 ## About this list
 
-Every job was read from the employer's own career page, not from a job board, and was new to us in the 7 days to 23 December 2026. Jobs close: check the employer's page before you apply. On OpeningsFirst the apply link for some jobs needs a membership; you can always find the same job on the employer's own careers site.
+Every job was read from the employer's own career page, not from a job board, and was new to us in the 7 days to 28 December 2026. Jobs close: check the employer's page before you apply. On OpeningsFirst the apply link for some jobs needs a membership; you can always find the same job on the employer's own careers site.
 
 **What the visa number means.** It counts the employer's H-1B-type filings (LCAs) for that kind of job in the US Department of Labor's public data up to 2026. It shows the employer has filed before, not that this job will be sponsored: ask the recruiter. A STEM OPT extension also needs an employer enrolled in E-Verify, which we don't check.
 
